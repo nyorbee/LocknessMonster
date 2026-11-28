@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Nuitka / build output
+*.build/
+*.dist/
+*.onefile-build/
+build/
+dist/
+*.exe
+
+# IDE
+.idea/
+.vscode/
+
+# App config (user data)
+config.json
